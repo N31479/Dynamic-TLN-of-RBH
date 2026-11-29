@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "omega_M": 0.0005,
+      "master_delta_real": 1.0178462233617005e-05,
+      "master_delta_imag": 0.006400061664062937,
+      "real_over_omega2": 40.71384893446802,
+      "imag_over_omega": 12.800123328125874,
+      "flux_relative_error": 3.196671816141361e-10
+    },
+    {
+      "omega_M": 0.001,
+      "master_delta_real": 4.071093695844146e-05,
+      "master_delta_imag": 0.012800354686530745,
+      "real_over_omega2": 40.71093695844146,
+      "imag_over_omega": 12.800354686530746,
+      "flux_relative_error": 3.029293482725848e-10
+    },
+    {
+      "omega_M": 0.002,
+      "master_delta_real": 0.00016274634985563358,
+      "master_delta_imag": 0.02560256029606525,
+      "real_over_omega2": 40.686587463908396,
+      "imag_over_omega": 12.801280148032625,
+      "flux_relative_error": 2.7198454599641764e-10
+    },
+    {
+      "omega_M": 0.004,
+      "master_delta_real": 0.0006448008045102459,
+      "master_delta_imag": 0.05121992948641948,
+      "real_over_omega2": 40.30005028189037,
+      "imag_over_omega": 12.804982371604869,
+      "flux_relative_error": 4.4633385876124976e-10
+    }
+  ],
+  "log_coefficient": 25.600000000000062,
+  "analytic_dissipative_coefficient": 12.8,
+  "analytic_log_coefficient": 25.6,
+  "master_static_response_real": 1.0736901169911964e-10,
+  "regularization_limit": [
+    {
+      "ratio": 0.1,
+      "real_over_omega2": 40.53052219799466,
+      "imag_over_omega": 12.674576814839062
+    },
+    {
+      "ratio": 0.03,
+      "real_over_omega2": 40.69433270915971,
+      "imag_over_omega": 12.789085431772657
+    },
+    {
+      "ratio": 0.01,
+      "real_over_omega2": 40.709799952665705,
+      "imag_over_omega": 12.799103050475082
+    }
+  ],
+  "analytic_conservative_coefficient": 40.70876551099873
+}

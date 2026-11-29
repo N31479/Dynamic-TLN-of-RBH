@@ -1,0 +1,1057 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "bardeen_plateau_0.0005",
+      "value": -9.774586744268387,
+      "reference": -9.779054160796292,
+      "absolute_difference": 0.004467416527905499,
+      "tolerance": 0.03488952708039814,
+      "passed": true
+    },
+    {
+      "name": "bardeen_plateau_0.001",
+      "value": -9.775336605552843,
+      "reference": -9.776395634910239,
+      "absolute_difference": 0.0010590293573962128,
+      "tolerance": 0.03488819781745512,
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_delta_0.002",
+      "value": -3.9084389549456725e-05,
+      "reference": -3.908432804183045e-05,
+      "absolute_difference": 6.150762627628488e-11,
+      "tolerance": 6.954216402091522e-08,
+      "passed": true
+    },
+    {
+      "name": "bardeen_plateau_0.002",
+      "value": -9.77109738736418,
+      "reference": -9.771082010457613,
+      "absolute_difference": 1.537690656761015e-05,
+      "tolerance": 0.03488554100522881,
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_delta_0.004",
+      "value": -0.00015514287568852512,
+      "reference": -0.00015514375495631405,
+      "absolute_difference": 8.792677889219672e-10,
+      "tolerance": 1.2757187747815704e-07,
+      "passed": true
+    },
+    {
+      "name": "bardeen_plateau_0.004",
+      "value": -9.69642973053282,
+      "reference": -9.696484684769628,
+      "absolute_difference": 5.4954236807347456e-05,
+      "tolerance": 0.034848242342384816,
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_delta_0.006",
+      "value": -0.00033745143526350813,
+      "reference": -0.000337452436650033,
+      "absolute_difference": 1.001386524862504e-09,
+      "tolerance": 2.187262183250165e-07,
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_delta_0.002",
+      "value": -3.5557896805702333e-06,
+      "reference": -3.5548024268935854e-06,
+      "absolute_difference": 9.872536766479276e-10,
+      "tolerance": 5.177740121344679e-08,
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_delta_0.004",
+      "value": -1.2682650969849743e-05,
+      "reference": -1.2681648927728321e-05,
+      "absolute_difference": 1.0020421214213969e-09,
+      "tolerance": 5.634082446386416e-08,
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_delta_0.006",
+      "value": -1.3495660899793641e-05,
+      "reference": -1.3495996567013033e-05,
+      "absolute_difference": 3.356672193922472e-10,
+      "tolerance": 5.674799828350651e-08,
+      "passed": true
+    },
+    {
+      "name": "hayward_plateau_0.0005",
+      "value": 22.415364107816917,
+      "reference": 22.413588474690243,
+      "absolute_difference": 0.0017756331266731706,
+      "tolerance": 0.04120679423734512,
+      "passed": true
+    },
+    {
+      "name": "hayward_plateau_0.001",
+      "value": 22.41229155993731,
+      "reference": 22.411950970207627,
+      "absolute_difference": 0.00034058972968153967,
+      "tolerance": 0.04120597548510381,
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_delta_0.002",
+      "value": 8.966471446419042e-05,
+      "reference": 8.966480367682248e-05,
+      "absolute_difference": 8.921263205984627e-11,
+      "tolerance": 9.483240183841125e-08,
+      "passed": true
+    },
+    {
+      "name": "hayward_plateau_0.002",
+      "value": 22.416178616047606,
+      "reference": 22.41620091920562,
+      "absolute_difference": 2.2303158015546387e-05,
+      "tolerance": 0.04120810045960281,
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_delta_0.004",
+      "value": 0.00035985641952557794,
+      "reference": 0.00035985602970022506,
+      "absolute_difference": 3.898253528788684e-10,
+      "tolerance": 2.2992801485011254e-07,
+      "passed": true
+    },
+    {
+      "name": "hayward_plateau_0.004",
+      "value": 22.491026220348623,
+      "reference": 22.491001856264067,
+      "absolute_difference": 2.43640845560833e-05,
+      "tolerance": 0.041245500928132034,
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_delta_0.006",
+      "value": 0.0008214006924710736,
+      "reference": 0.0008213997203801288,
+      "absolute_difference": 9.720909447405793e-10,
+      "tolerance": 4.606998601900644e-07,
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_delta_0.002",
+      "value": -2.8220083150257896e-05,
+      "reference": -2.8220464752633406e-05,
+      "absolute_difference": 3.8160237550918254e-10,
+      "tolerance": 6.41102323763167e-08,
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_delta_0.004",
+      "value": -0.00011135473511990756,
+      "reference": -0.0001113533859481718,
+      "absolute_difference": 1.3491717357709933e-09,
+      "tolerance": 1.056766929740859e-07,
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_delta_0.006",
+      "value": -0.0002355822840297004,
+      "reference": -0.0002355828245797803,
+      "absolute_difference": 5.405500799033312e-10,
+      "tolerance": 1.6779141228989013e-07,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_plateau_0.0005",
+      "value": 11.568541137971543,
+      "reference": 11.576384364350462,
+      "absolute_difference": 0.007843226378918544,
+      "tolerance": 0.03578819218217523,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_plateau_0.001",
+      "value": 11.564916803910249,
+      "reference": 11.559963886091362,
+      "absolute_difference": 0.004952917818886959,
+      "tolerance": 0.03577998194304568,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_delta_0.002",
+      "value": 4.626062583636575e-05,
+      "reference": 4.626178231447135e-05,
+      "absolute_difference": 1.1564781056012659e-09,
+      "tolerance": 7.313089115723568e-08,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_plateau_0.002",
+      "value": 11.565156459091439,
+      "reference": 11.565445578617839,
+      "absolute_difference": 0.0002891195263998725,
+      "tolerance": 0.03578272278930892,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_delta_0.004",
+      "value": 0.0001861647387871344,
+      "reference": 0.00018616315668044562,
+      "absolute_difference": 1.5821066887676018e-09,
+      "tolerance": 1.4308157834022282e-07,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_plateau_0.004",
+      "value": 11.6352961741959,
+      "reference": 11.635197292527852,
+      "absolute_difference": 9.888166804827847e-05,
+      "tolerance": 0.03581759864626392,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_delta_0.006",
+      "value": 0.0004298514275331158,
+      "reference": 0.0004298520340443939,
+      "absolute_difference": 6.065112781038391e-10,
+      "tolerance": 2.6492601702219696e-07,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_delta_0.002",
+      "value": 6.061383566952157e-07,
+      "reference": 6.059869001671869e-07,
+      "absolute_difference": 1.5145652802879744e-10,
+      "tolerance": 5.0302993450083594e-08,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_delta_0.004",
+      "value": 3.858556102716706e-06,
+      "reference": 3.858516690298598e-06,
+      "absolute_difference": 3.941241810756296e-11,
+      "tolerance": 5.1929258345149294e-08,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_delta_0.006",
+      "value": 2.2582135822301775e-05,
+      "reference": 2.25855358384806e-05,
+      "absolute_difference": 3.4000161788246388e-09,
+      "tolerance": 6.12927679192403e-08,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0_source_coefficient_real",
+      "value": 0.9999998386853137,
+      "reference": 0.9999998386853148,
+      "absolute_difference": 1.1102230246251565e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0_local_tail_real",
+      "value": -7.088533599546394,
+      "reference": -7.088533599546404,
+      "absolute_difference": 9.769962616701378e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0_response_g_tail_real",
+      "value": 1.0673816257941662,
+      "reference": 1.067381625799655,
+      "absolute_difference": 5.488720589141849e-12,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0_total_response_real",
+      "value": -6.021151973752228,
+      "reference": -6.021151973746749,
+      "absolute_difference": 5.4791726711300726e-12,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0_canonical_k_real",
+      "value": 6.020093685634705,
+      "reference": 6.020093685634705,
+      "absolute_difference": 0.0,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0_full_metric_k_real",
+      "value": 6.020093685634705,
+      "reference": 6.020093685634705,
+      "absolute_difference": 0.0,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0005_source_coefficient_real",
+      "value": 1.000000462593592,
+      "reference": 1.0000004625935934,
+      "absolute_difference": 1.3322676295501878e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0005_local_tail_real",
+      "value": -7.0885262996931715,
+      "reference": -7.088526299693181,
+      "absolute_difference": 9.769962616701378e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0005_response_g_tail_real",
+      "value": 1.0673756355709172,
+      "reference": 1.067375636020313,
+      "absolute_difference": 4.4939585386316594e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0005_total_response_real",
+      "value": -6.0211506641222545,
+      "reference": -6.021150663672868,
+      "absolute_difference": 4.4938630594515416e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0005_canonical_k_real",
+      "value": 6.020099289475732,
+      "reference": 6.0200992890318235,
+      "absolute_difference": 4.439089096308635e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.0005_full_metric_k_real",
+      "value": 6.020088619359907,
+      "reference": 6.020088618915999,
+      "absolute_difference": 4.439080214524438e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.001_source_coefficient_real",
+      "value": 1.0000023343188829,
+      "reference": 1.000002334318884,
+      "absolute_difference": 1.1102230246251565e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.001_local_tail_real",
+      "value": -7.088504400193447,
+      "reference": -7.0885044001934565,
+      "absolute_difference": 9.769962616701378e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.001_response_g_tail_real",
+      "value": 1.0673576680000174,
+      "reference": 1.0673576683460944,
+      "absolute_difference": 3.460769448793144e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.001_total_response_real",
+      "value": -6.021146732193429,
+      "reference": -6.021146731847362,
+      "absolute_difference": 3.460671749166977e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.001_canonical_k_real",
+      "value": 6.020116097926264,
+      "reference": 6.020116097585675,
+      "absolute_difference": 3.405888904239873e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.001_full_metric_k_real",
+      "value": 6.020073417531804,
+      "reference": 6.020073417191218,
+      "absolute_difference": 3.405862258887282e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.002_source_coefficient_real",
+      "value": 1.0000098212268687,
+      "reference": 1.00000982122687,
+      "absolute_difference": 1.3322676295501878e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.002_local_tail_real",
+      "value": -7.0884168030936845,
+      "reference": -7.088416803093693,
+      "absolute_difference": 8.881784197001252e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.002_response_g_tail_real",
+      "value": 1.0672857794903388,
+      "reference": 1.0672857794066157,
+      "absolute_difference": 8.372302851000768e-11,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.002_total_response_real",
+      "value": -6.0211310236033455,
+      "reference": -6.021131023687078,
+      "absolute_difference": 8.37321323388096e-11,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.002_canonical_k_real",
+      "value": 6.0201833503491695,
+      "reference": 6.020183350438382,
+      "absolute_difference": 8.921219318835938e-11,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.002_full_metric_k_real",
+      "value": 6.020012629872406,
+      "reference": 6.020012629961616,
+      "absolute_difference": 8.920952865310028e-11,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.004_source_coefficient_real",
+      "value": 1.0000397689679597,
+      "reference": 1.0000397689679608,
+      "absolute_difference": 1.1102230246251565e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.004_local_tail_real",
+      "value": -7.088066429080823,
+      "reference": -7.088066429080833,
+      "absolute_difference": 9.769962616701378e-15,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.004_response_g_tail_real",
+      "value": 1.0669970497822951,
+      "reference": 1.0669970501775998,
+      "absolute_difference": 3.953046778804037e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.004_total_response_real",
+      "value": -6.0210693792985275,
+      "reference": -6.021069378903233,
+      "absolute_difference": 3.9529446382857714e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.004_canonical_k_real",
+      "value": 6.020453542054231,
+      "reference": 6.020453541664405,
+      "absolute_difference": 3.8982594929848347e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "prescription_0.004_full_metric_k_real",
+      "value": 6.019770677687747,
+      "reference": 6.019770677297948,
+      "absolute_difference": 3.8979930394589246e-10,
+      "tolerance": 5e-07,
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_conservative_0.0005",
+      "value": 40.71384893446802,
+      "reference": 40.71420643764857,
+      "absolute_difference": 0.00035750318055249863,
+      "tolerance": 0.03,
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_dissipative_0.0005",
+      "value": 12.800123328125874,
+      "reference": 12.800123318793855,
+      "absolute_difference": 9.33201960151564e-09,
+      "tolerance": 0.002,
+      "passed": true
+    },
+    {
+      "name": "current_0.0005",
+      "value": 3.196671816141361e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_conservative_0.001",
+      "value": 40.71093695844146,
+      "reference": 40.71062940919353,
+      "absolute_difference": 0.00030754924792830707,
+      "tolerance": 0.03,
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_dissipative_0.001",
+      "value": 12.800354686530746,
+      "reference": 12.800354682656085,
+      "absolute_difference": 3.874660592373402e-09,
+      "tolerance": 0.002,
+      "passed": true
+    },
+    {
+      "name": "current_0.001",
+      "value": 3.029293482725848e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_conservative_0.002",
+      "value": 40.686587463908396,
+      "reference": 40.686613555524524,
+      "absolute_difference": 2.609161612809885e-05,
+      "tolerance": 0.03,
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_dissipative_0.002",
+      "value": 12.801280148032625,
+      "reference": 12.801280154851097,
+      "absolute_difference": 6.818472897407446e-09,
+      "tolerance": 0.002,
+      "passed": true
+    },
+    {
+      "name": "current_0.002",
+      "value": 2.7198454599641764e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "current_0.004",
+      "value": 4.4633385876124976e-10,
+      "tolerance": 1e-07,
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_source_logarithm",
+      "value": 25.600000000000062,
+      "reference": 25.6,
+      "absolute_difference": 6.039613253960852e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_metric_dynamic_tln_vs_ell_ratio.pdf",
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_metric_dynamic_tln_vs_ell_ratio.png",
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_metric_dynamic_tln_vs_frequency.pdf",
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_metric_dynamic_tln_vs_frequency.png",
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_metric_dynamic_tln_vs_ell_ratio.pdf",
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_metric_dynamic_tln_vs_ell_ratio.png",
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_metric_dynamic_tln_vs_frequency.pdf",
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_metric_dynamic_tln_vs_frequency.png",
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_metric_dynamic_tln_vs_ell_ratio.pdf",
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_metric_dynamic_tln_vs_ell_ratio.png",
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_metric_dynamic_tln_vs_frequency.pdf",
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_metric_dynamic_tln_vs_frequency.png",
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_metric_dynamic_tln_vs_ell_ratio.pdf",
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_metric_dynamic_tln_vs_ell_ratio.png",
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_metric_dynamic_tln_vs_frequency.pdf",
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_metric_dynamic_tln_vs_frequency.png",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_metric_dynamic_tln_vs_ell_ratio.pdf",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_metric_dynamic_tln_vs_ell_ratio.png",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_metric_dynamic_tln_vs_frequency.pdf",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_metric_dynamic_tln_vs_frequency.png",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_metric_dynamic_tln_vs_ell_ratio.pdf",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_metric_dynamic_tln_vs_ell_ratio.png",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_metric_dynamic_tln_vs_frequency.pdf",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_metric_dynamic_tln_vs_frequency.png",
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_qnm_proximity.pdf",
+      "passed": true
+    },
+    {
+      "name": "bardeen_polar_qnm_proximity.png",
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_qnm_proximity.pdf",
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_qnm_proximity.png",
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_qnm_proximity.pdf",
+      "passed": true
+    },
+    {
+      "name": "hayward_polar_qnm_proximity.png",
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_qnm_proximity.pdf",
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_qnm_proximity.png",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_qnm_proximity.pdf",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_polar_qnm_proximity.png",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_qnm_proximity.pdf",
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_qnm_proximity.png",
+      "passed": true
+    },
+    {
+      "name": "scalar_shell_eft_all_models.pdf",
+      "passed": true
+    },
+    {
+      "name": "all_models_static_direct.pdf",
+      "passed": true
+    },
+    {
+      "name": "tensor_probe_all_models.pdf",
+      "passed": true
+    },
+    {
+      "name": "Table_04_metric_prescriptions.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_04_metric_prescriptions.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_05_null_static_split.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_05_null_static_split.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_06_axial_metric_prescriptions.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_06_axial_metric_prescriptions.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_07_qnm_proximity.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_07_qnm_proximity.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_08_dynamic_convergence.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_08_dynamic_convergence.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_09_quadratic_plateau.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_09_quadratic_plateau.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_10_axial_quadratic_scaling.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_10_axial_quadratic_scaling.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_11_polar_peak_convergence.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_11_polar_peak_convergence.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_12_axial_peak_convergence.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_12_axial_peak_convergence.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_13_schwarzschild_response.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_13_schwarzschild_response.tex",
+      "passed": true
+    },
+    {
+      "name": "Table_10_axial_frequency_order_convergence.csv",
+      "passed": true
+    },
+    {
+      "name": "Table_10_axial_frequency_order_convergence.tex",
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_regularization_limit.csv",
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_regularization_limit.tex",
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_analytic_coefficients.csv",
+      "passed": true
+    },
+    {
+      "name": "Schwarzschild_analytic_coefficients.tex",
+      "passed": true
+    },
+    {
+      "name": "bardeen_axial_quadratic_ratio_N22",
+      "value": 4.003595622757011,
+      "reference": 4.0,
+      "absolute_difference": 0.0035956227570110855,
+      "tolerance": 0.08,
+      "passed": true
+    },
+    {
+      "name": "hayward_axial_quadratic_ratio_N22",
+      "value": 4.000587250606402,
+      "reference": 4.0,
+      "absolute_difference": 0.0005872506064017458,
+      "tolerance": 0.08,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_quadratic_ratio_N26",
+      "value": 4.0186658474740335,
+      "reference": 4.0,
+      "absolute_difference": 0.018665847474033548,
+      "tolerance": 0.08,
+      "passed": true
+    },
+    {
+      "name": "fan_wang_axial_quadratic_ratio_N22",
+      "value": 4.023733908921302,
+      "reference": 4.0,
+      "absolute_difference": 0.023733908921301783,
+      "tolerance": 0.08,
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_control_count",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_4_10 12 14 16_delta_can_real",
+      "value": 8.966480367682248e-05,
+      "reference": 8.97e-05,
+      "absolute_difference": 3.51963231775182e-08,
+      "tolerance": 2.6909999999999997e-06,
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_4_10 12 14 16_delta_full_real",
+      "value": -8.105567308891204e-05,
+      "reference": -8.11e-05,
+      "absolute_difference": 4.432691108796399e-08,
+      "tolerance": 2.4330000000000003e-06,
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_4_9 11 13 15_delta_can_real",
+      "value": 8.985192254908052e-05,
+      "reference": 8.97e-05,
+      "absolute_difference": 1.5192254908052375e-07,
+      "tolerance": 2.6909999999999997e-06,
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_4_9 11 13 15_delta_full_real",
+      "value": -8.087777809664166e-05,
+      "reference": -8.11e-05,
+      "absolute_difference": 2.222219033583446e-07,
+      "tolerance": 2.4330000000000003e-06,
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_6_10 12 14 16_delta_can_real",
+      "value": 8.903080740779738e-05,
+      "reference": 8.97e-05,
+      "absolute_difference": 6.691925922026193e-07,
+      "tolerance": 2.6909999999999997e-06,
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_6_10 12 14 16_delta_full_real",
+      "value": -8.167524208203598e-05,
+      "reference": -8.11e-05,
+      "absolute_difference": 5.752420820359769e-07,
+      "tolerance": 2.4330000000000003e-06,
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Hayward_polar_metric_prescription_controls.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_control_count",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_6_10 12 14 16_delta_can_real",
+      "value": 5.884610888326545e-07,
+      "reference": 5.88e-07,
+      "absolute_difference": 4.610888326544785e-10,
+      "tolerance": 1.764e-08,
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_6_10 12 14 16_delta_full_real",
+      "value": -5.802241436457013e-06,
+      "reference": -5.8e-06,
+      "absolute_difference": 2.241436457012941e-09,
+      "tolerance": 1.74e-07,
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_6_9 11 13 15_delta_can_real",
+      "value": 5.894037997884918e-07,
+      "reference": 5.88e-07,
+      "absolute_difference": 1.4037997884917633e-09,
+      "tolerance": 1.764e-08,
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_6_9 11 13 15_delta_full_real",
+      "value": -5.801299731733414e-06,
+      "reference": -5.8e-06,
+      "absolute_difference": 1.2997317334139283e-09,
+      "tolerance": 1.74e-07,
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_8_10 12 14 16_delta_can_real",
+      "value": 5.895819443311441e-07,
+      "reference": 5.88e-07,
+      "absolute_difference": 1.5819443311440922e-09,
+      "tolerance": 1.764e-08,
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_8_10 12 14 16_delta_full_real",
+      "value": -5.801120525537385e-06,
+      "reference": -5.8e-06,
+      "absolute_difference": 1.1205255373844872e-09,
+      "tolerance": 1.74e-07,
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    },
+    {
+      "name": "Fan_Wang_axial_metric_prescriptions.csv_opposite_corrections",
+      "passed": true
+    }
+  ]
+}

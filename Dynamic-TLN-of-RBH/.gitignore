@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.aux
+*.fls
+*.fdb_latexmk
+tables/all_tables.log
+tables/all_tables.pdf

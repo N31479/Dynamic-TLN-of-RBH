@@ -1,0 +1,23 @@
+{
+  "small_charge_a2_range": [
+    0.07999951951685619,
+    0.08000499291183646
+  ],
+  "small_charge_a2_spread": 5.473394980276547e-06,
+  "zero_charge_derivatives": [
+    0.07999465453373612,
+    0.0799967242960664
+  ],
+  "radial_a2": [
+    0.029956909367609596,
+    0.06886066770889736,
+    0.08000074365669937,
+    0.08000103984471825
+  ],
+  "maximum_log_coefficient_error": 8.429726101183421e-15,
+  "maximum_static_fit_error": 0.0009916214337799545,
+  "maximum_relative_static_fit_error_percent": 0.04558470101836266,
+  "maximum_static_horizon_spread": 3.9233419801831815e-07,
+  "maximum_dynamic_horizon_spread": 1.9251925680219593e-07,
+  "maximum_relative_dynamic_horizon_spread_percent": 6.181536823553582
+}

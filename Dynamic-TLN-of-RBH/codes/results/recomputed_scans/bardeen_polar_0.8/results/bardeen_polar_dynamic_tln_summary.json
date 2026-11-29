@@ -1,0 +1,24 @@
+{
+  "model": "bardeen",
+  "parity": "polar",
+  "mass": 1.0,
+  "charge": 0.6158402871356009,
+  "charge_ratio": 0.8,
+  "definition": "Near-zone source/response coefficient of reconstructed -f H0, with the zero-frequency constant fixed by the direct coupled static calculation",
+  "static_reference": 1.566386281514544,
+  "match_radii": [
+    10.0,
+    12.0,
+    14.0,
+    16.0
+  ],
+  "frequencies": [
+    0.002,
+    0.004,
+    0.006
+  ],
+  "series_order": 18,
+  "omega_order": 2,
+  "log_order": 5,
+  "response_definition": "K(omega)=k_static-[c_metric(omega)-c_metric(0)]/M^5"
+}

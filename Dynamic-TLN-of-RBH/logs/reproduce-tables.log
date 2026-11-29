@@ -1,0 +1,235 @@
+Running codes/response_diagnostics.py
+hayward polar [(0.00025, 22.415027285509286), (0.0005, 22.413588474690243), (0.001, 22.411950970207627), (0.002, 22.41620091920562), (0.004, 22.491001856264067), (0.006, 22.816658899448022)]
+fan_wang polar [(0.00025, 11.617821938231932), (0.0005, 11.576384364350462), (0.001, 11.559963886091362), (0.002, 11.565445578617839), (0.004, 11.635197292527852), (0.006, 11.940334279010942)]
+bardeen axial [(0.00025, -0.8817238449437365), (0.0005, -0.8938941365075962), (0.001, -0.8948606346630876), (0.002, -0.8887006067233963), (0.004, -0.7926030579830201), (0.006, -0.3748887935281398)]
+bardeen polar [(0.00025, -9.780622024418255), (0.0005, -9.779054160796292), (0.001, -9.776395634910239), (0.002, -9.771082010457613), (0.004, -9.696484684769628), (0.006, -9.37367879583425)]
+hayward axial [(0.00025, -7.056673461072391), (0.0005, -7.062088249552567), (0.001, -7.060863408282742), (0.002, -7.055116188158352), (0.004, -6.959586621760738), (0.006, -6.543967349438342)]
+fan_wang axial [(0.00025, 0.16215952027524305), (0.0005, 0.15305223708613958), (0.001, 0.1470289579542779), (0.002, 0.15149672504179673), (0.004, 0.2411572931436624), (0.006, 0.62737599551335)]
+Running codes/response_diagnostics.py
+hayward polar [(0.002, 22.46298063727013), (0.004, 22.497984104464834), (0.006, 22.650702398889198)]
+fan_wang polar [(0.002, 11.55861478764913), (0.004, 11.591708504667146), (0.006, 11.734989021126307)]
+bardeen axial [(0.002, -0.8923641642466051), (0.004, -0.8478791290213711), (0.006, -0.6531204900596866)]
+hayward axial [(0.002, -7.060188376181539), (0.004, -7.016043452984683), (0.006, -6.8226233272297385)]
+bardeen polar [(0.002, -9.7877419495764), (0.004, -9.752696619810308), (0.006, -9.601121457249905)]
+fan_wang axial [(0.002, 0.14747100799688437), (0.004, 0.18921653673059957), (0.006, 0.3689241505215942)]
+Running codes/metric_prescription_check.py
+[
+  {
+    "omega_M": 0.0,
+    "cg_real": 1.067383826765887,
+    "cg_imag": 0.0,
+    "ce_real": -2.1369227613623383,
+    "source_coefficient_real": 0.9999998386853148,
+    "source_coefficient_imag": 3.816783306245044e-68,
+    "local_tail_real": -7.088533599546404,
+    "response_g_tail_real": 1.067381625799655,
+    "response_e_tail_real": -0.0,
+    "total_response_real": -6.021151973746749,
+    "total_response_imag": 7.936902501024251e-60,
+    "metric_ratio_real": -6.02115294504714,
+    "metric_ratio_imag": 7.936904011177784e-60,
+    "canonical_k_real": 6.020093685634705,
+    "canonical_k_imag": -0.0,
+    "full_metric_k_real": 6.020093685634705,
+    "full_metric_k_imag": -0.0
+  },
+  {
+    "omega_M": 0.0005,
+    "cg_real": 1.067378223368768,
+    "cg_imag": 0.00015282908557509312,
+    "ce_real": -2.1369249329205138,
+    "source_coefficient_real": 1.0000004625935934,
+    "source_coefficient_imag": -7.959831793674124e-25,
+    "local_tail_real": -7.088526299693181,
+    "response_g_tail_real": 1.067375636020313,
+    "response_e_tail_real": 0.0,
+    "total_response_real": -6.021150663672868,
+    "total_response_imag": 0.00015282871511400467,
+    "metric_ratio_real": -6.021147878328434,
+    "metric_ratio_imag": 0.00015282864441645285,
+    "canonical_k_real": 6.0200992890318235,
+    "canonical_k_imag": -0.00015282908557509312,
+    "full_metric_k_real": 6.020088618915999,
+    "full_metric_k_imag": -0.00015282864441645285
+  },
+  {
+    "omega_M": 0.001,
+    "cg_real": 1.0673614148149166,
+    "cg_imag": 0.00030567386969479964,
+    "ce_real": -2.1369313346061922,
+    "source_coefficient_real": 1.000002334318884,
+    "source_coefficient_imag": -1.0189107979644301e-22,
+    "local_tail_real": -7.0885044001934565,
+    "response_g_tail_real": 1.0673576683460944,
+    "response_e_tail_real": 0.0,
+    "total_response_real": -6.021146731847362,
+    "total_response_imag": 0.00030567279677085215,
+    "metric_ratio_real": -6.021132676603653,
+    "metric_ratio_imag": 0.00030567208323473594,
+    "canonical_k_real": 6.020116097585675,
+    "canonical_k_imag": -0.00030567386969479964,
+    "full_metric_k_real": 6.020073417191218,
+    "full_metric_k_imag": -0.00030567208323473594
+  },
+  {
+    "omega_M": 0.002,
+    "cg_real": 1.0672941619622098,
+    "cg_imag": 0.0006114734889791979,
+    "ce_real": -2.1369572835644073,
+    "source_coefficient_real": 1.00000982122687,
+    "source_coefficient_imag": -1.304474086632445e-20,
+    "local_tail_real": -7.088416803093693,
+    "response_g_tail_real": 1.0672857794066157,
+    "response_e_tail_real": 0.0,
+    "total_response_real": -6.021131023687078,
+    "total_response_imag": 0.0006114686864508057,
+    "metric_ratio_real": -6.021071889374051,
+    "metric_ratio_imag": 0.0006114626811370916,
+    "canonical_k_real": 6.020183350438382,
+    "canonical_k_imag": -0.0006114734889791979,
+    "full_metric_k_real": 6.020012629961616,
+    "full_metric_k_imag": -0.0006114626811370916
+  },
+  {
+    "omega_M": 0.004,
+    "cg_real": 1.067023970736187,
+    "cg_imag": 0.001223952645446193,
+    "ce_real": -2.137060745086436,
+    "source_coefficient_real": 1.0000397689679608,
+    "source_coefficient_imag": -1.6710998994015688e-18,
+    "local_tail_real": -7.088066429080833,
+    "response_g_tail_real": 1.0669970501775998,
+    "response_e_tail_real": 0.0,
+    "total_response_real": -6.021069378903233,
+    "total_response_imag": 0.001223921765644236,
+    "metric_ratio_real": -6.020829936710383,
+    "metric_ratio_imag": 0.0012238730934743835,
+    "canonical_k_real": 6.020453541664405,
+    "canonical_k_imag": -0.001223952645446193,
+    "full_metric_k_real": 6.019770677297948,
+    "full_metric_k_imag": -0.0012238730934743835
+  }
+]
+Running codes/polar_full_metric_controls.py
+Running codes/axial_full_metric_check.py
+Running codes/schwarzschild_response_benchmark.py
+{
+  "rows": [
+    {
+      "omega_M": 0.0005,
+      "master_delta_real": 1.0178551609412142e-05,
+      "master_delta_imag": 0.006400061659396927,
+      "real_over_omega2": 40.71420643764857,
+      "imag_over_omega": 12.800123318793855,
+      "flux_relative_error": 1.1720158177297435e-10
+    },
+    {
+      "omega_M": 0.001,
+      "master_delta_real": 4.071062940919353e-05,
+      "master_delta_imag": 0.012800354682656086,
+      "real_over_omega2": 40.71062940919353,
+      "imag_over_omega": 12.800354682656085,
+      "flux_relative_error": 1.9159129838186573e-10
+    },
+    {
+      "omega_M": 0.002,
+      "master_delta_real": 0.00016274645422209807,
+      "master_delta_imag": 0.025602560309702194,
+      "real_over_omega2": 40.686613555524524,
+      "imag_over_omega": 12.801280154851097,
+      "flux_relative_error": 1.2394152371086875e-10
+    },
+    {
+      "omega_M": 0.004,
+      "master_delta_real": 0.0006448005628126833,
+      "master_delta_imag": 0.05121992957433384,
+      "real_over_omega2": 40.30003517579271,
+      "imag_over_omega": 12.80498239358346,
+      "flux_relative_error": 2.92973978410771e-10
+    }
+  ],
+  "log_coefficient": 25.600000000000133,
+  "analytic_dissipative_coefficient": 12.8,
+  "analytic_log_coefficient": 25.6,
+  "master_static_response_real": 1.116809018810609e-10,
+  "regularization_limit": [
+    {
+      "ratio": 0.1,
+      "real_over_omega2": 40.53088095218958,
+      "imag_over_omega": 12.674576820154327
+    },
+    {
+      "ratio": 0.03,
+      "real_over_omega2": 40.695108587078444,
+      "imag_over_omega": 12.789085447342208
+    },
+    {
+      "ratio": 0.01,
+      "real_over_omega2": 40.709211718476425,
+      "imag_over_omega": 12.799103057135548
+    }
+  ],
+  "analytic_conservative_coefficient": 40.70876551099873
+}
+Running codes/reproduce_convergence.py
+Bardeen polar: fitting the three small-charge scans
+Bardeen polar two-sided matching: ratio 0
+Bardeen polar two-sided matching: ratio 0.01
+Bardeen polar two-sided matching: ratio 0.005
+Bardeen polar two-sided matching: ratio 0.03
+Bardeen polar two-sided matching: ratio 0.02
+Bardeen polar two-sided matching: ratio 0.0025
+Bardeen polar two-sided matching: ratio 0.04
+Bardeen polar two-sided matching: ratio 0.06
+Near-extremal bardeen axial: horizon offset 2e-06
+Near-extremal bardeen axial: horizon offset 5e-07
+Near-extremal bardeen axial: horizon offset 1e-06
+Near-extremal hayward polar: horizon offset 1e-06
+Near-extremal hayward polar: horizon offset 2e-06
+Near-extremal hayward polar: horizon offset 5e-07
+Near-extremal hayward axial: horizon offset 1e-06
+Near-extremal hayward axial: horizon offset 2e-06
+Near-extremal hayward axial: horizon offset 5e-07
+Near-extremal fan_wang polar: horizon offset 1e-06
+Near-extremal fan_wang polar: horizon offset 2e-06
+Near-extremal fan_wang polar: horizon offset 5e-07
+Near-extremal fan_wang axial: horizon offset 2e-06
+Near-extremal fan_wang axial: horizon offset 1e-06
+Near-extremal fan_wang axial: horizon offset 5e-07
+Near-extremal bardeen polar: horizon offset 5e-07
+Near-extremal bardeen polar: horizon offset 2e-06
+Near-extremal bardeen polar: horizon offset 1e-06
+{
+  "small_charge_a2_range": [
+    0.07999891539584494,
+    0.08000509660706702
+  ],
+  "small_charge_a2_spread": 6.181211222075489e-06,
+  "zero_charge_derivatives": [
+    0.07999961017791239,
+    0.080005914119656
+  ],
+  "radial_a2": [
+    0.02995757496585709,
+    0.06885737990676095,
+    0.0800018583987262,
+    0.07999617576814642
+  ],
+  "maximum_log_coefficient_error": 8.427991377707444e-15,
+  "maximum_static_fit_error": 0.0009915957233692652,
+  "maximum_relative_static_fit_error_percent": 0.045583519653070476,
+  "maximum_static_horizon_spread": 4.633277788101964e-07,
+  "maximum_dynamic_horizon_spread": 2.381148052043358e-07,
+  "maximum_relative_dynamic_horizon_spread_percent": 7.828397294061377
+}
+Running codes/process_polar_scans.py
+Running codes/plot_canonical_responses.py
+Running codes/plot_qnm_proximity.py
+QNM proximity plots: figures
+Running codes/dynamic_tln_convergence.py
+Running codes/export_manuscript_tables.py
+Exported the manuscript table data.
+Running codes/axial_scaling_check.py
+Running codes/verify_reproduction.py
+192/192 reproduction checks passed.
+Finished in 320.71 s. Plots: figures/; tables: tables/.

@@ -1,0 +1,11 @@
+Running codes/process_polar_scans.py
+Running codes/plot_canonical_responses.py
+Running codes/plot_qnm_proximity.py
+QNM proximity plots: figures
+Running codes/dynamic_tln_convergence.py
+Running codes/export_manuscript_tables.py
+Exported the manuscript table data.
+Running codes/axial_scaling_check.py
+Running codes/verify_reproduction.py
+178/178 reproduction checks passed.
+Finished in 11.53 s. Plots: figures/; tables: tables/.
