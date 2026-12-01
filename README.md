@@ -27,8 +27,8 @@ The finite-frequency extraction subtracts the static amplitude at each matching 
 | Figures | Files in `figures/` |
 | --- | --- |
 | 1, 2 | `scalar_shell_eft_all_models.pdf`, `all_models_static_direct.pdf` |
-| 3, 5, 7, 9, 12, 13 | `<model>_<parity>_metric_dynamic_tln_vs_ell_ratio.pdf` and `<model>_<parity>_metric_dynamic_tln_vs_frequency.pdf` |
-| 4, 6, 8, 10, 11, 14 | `<model>_<parity>_qnm_proximity.pdf` |
+| 3, 5, 7, 9, 11, 13 | `<model>_<parity>_metric_dynamic_tln_vs_ell_ratio.pdf` and `<model>_<parity>_metric_dynamic_tln_vs_frequency.pdf` |
+| 4, 6, 8, 10, 12, 14 | `<model>_<parity>_qnm_proximity.pdf` |
 | 15 | `tensor_probe_all_models.pdf` |
 
 The CSV and LaTeX files in `tables/` follow the numbering of manuscript Tables 4–13. Compile `all_tables.tex` from that directory to view the tables together. The static-fit data for Tables 2–3 are under `codes/results/`. The recurrence and matching used for the appendix amplitudes are implemented in `codes/numerical_nearzone_asymptotics.py`.
