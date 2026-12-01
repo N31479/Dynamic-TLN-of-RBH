@@ -1,4 +1,4 @@
-"""Reproduce the manuscript's metric-response plots, QNM proximity plots, and tables."""
+"""Reproduce the manuscript's metric-response plots, QNM-proximity plots, and tables."""
 from pathlib import Path
 import argparse,os,subprocess,sys,json,time,platform,importlib.metadata
 ROOT=Path(__file__).resolve().parent
