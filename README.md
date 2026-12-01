@@ -20,7 +20,7 @@ python reproduce.py --mode data
 | `python codes/schwarzschild_polar_benchmark.py` | Reproduces the polar Schwarzschild (Zerilli) benchmark in Appendix A.5. |
 | `python codes/axial_scaling_check.py --workers 3` | Recomputes the axial response through $\omega^4$, $\omega^6$, and $\omega^8$ for Table 10. |
 
-The finite-frequency extraction subtracts the static amplitude at each matching radius before extrapolating the difference. The low-frequency plots use the canonical response with the outer series through $\omega^4$. Table 10 gives the higher-order axial checks. The QNM comparison uses the magnitude of the direct master-field scattering response and measures the peak offset in units of the fitted damping width.
+The finite frequency extraction subtracts the static amplitude at each matching radius before extrapolating the difference. The low frequency plots use the canonical response with the outer series through $\omega^4$. Table 10 gives the higher order axial checks. The QNM comparison uses the magnitude of the direct master-field scattering response and measures the peak offset in units of the fitted damping width.
 
 ## Manuscript figures and tables
 
