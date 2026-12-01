@@ -54,8 +54,8 @@ for i,model in enumerate(MODELS):
         axes[i,0].plot(x,shell,'--',lw=1.35,color=line.get_color(),label=rf'shell, $M\omega={om:g}$')
         axes[i,1].plot(x,shell-direct,'o-',ms=3.3,lw=1.25,color=line.get_color(),label=rf'$M\omega={om:g}$')
     axes[i,0].set_title(labels[model])
-    axes[i,0].set_ylabel(r'renormalized scalar response $\Delta\Lambda_0$')
-    axes[i,1].set_ylabel('shell minus direct')
+    axes[i,0].set_ylabel(r'$\mathrm{Re}\,\Lambda_0$')
+    axes[i,1].set_ylabel(r'$\mathrm{Re}(\Lambda_0^{\mathrm{shell}}-\Lambda_0^{\mathrm{direct}})$')
     for ax in axes[i]:
         ax.axhline(0,lw=.7,color='0.5');ax.set_xlabel(r'$\ell/\ell_{\rm ext}$');ax.grid(alpha=.22);ax.legend(frameon=False,fontsize=7.2)
 fig.suptitle('Scalar shell EFT with same-background source subtraction',y=.995)
