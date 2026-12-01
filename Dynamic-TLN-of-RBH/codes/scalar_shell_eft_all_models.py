@@ -639,7 +639,9 @@ def shell_delta_profile(model_name: str, charge: float, omega: float, radii=SHEL
 
 def extrapolate_shell_response(model_name: str, charge: float, omega: float, radii=SHELL_RADII, degree=FIT_DEGREE):
     radii = np.asarray(radii, dtype=float)
-    values = shell_delta_profile(model_name, charge, omega, radii)
+    values = (3.0 / (4.0 * np.pi)) * renormalized_shell_profile(
+        model_name, charge, omega, radii
+    )
     x = 2.0 * MASS / radii
     design = np.column_stack([x**power for power in range(degree + 1)])
     real_parameters, _, _, _ = np.linalg.lstsq(design, values.real, rcond=None)
@@ -686,20 +688,12 @@ def run():
             direct_values = []
             shell_values = []
             fit_residuals = []
-            schwarzschild_bundle = solution_bundle(
-                model_name, 0.0, omega, SHELL_RADII
-            )
-            schwarzschild_direct = response_from_bundle(schwarzschild_bundle)
-            schwarzschild_shell = renormalized_profile_from_bundle(
-                model_name, 0.0, schwarzschild_bundle
-            )
             for ratio in RATIOS:
                 charge = ratio * extremal
                 bundle = solution_bundle(model_name, charge, omega, SHELL_RADII)
-                direct = response_from_bundle(bundle) - schwarzschild_direct
+                direct = response_from_bundle(bundle)
                 shell_profile = (3.0 / (4.0 * np.pi)) * (
                     renormalized_profile_from_bundle(model_name, charge, bundle)
-                    - schwarzschild_shell
                 )
                 shell_fit = extrapolate_profile_values(
                     SHELL_RADII, shell_profile, FIT_DEGREE
@@ -741,21 +735,16 @@ def run():
 
         control_radii = np.array([18.0, 24.0, 30.0])
         control_bundle = solution_bundle(model_name, charge, omega, control_radii)
-        control_schw_bundle = solution_bundle(model_name, 0.0, omega, control_radii)
         direct_radius_values = []
         for control_radius in control_radii:
             direct_radius_values.append(
                 response_from_bundle(control_bundle, float(control_radius))
-                - response_from_bundle(control_schw_bundle, float(control_radius))
             )
 
         reference_radius_values = []
         single_radius = np.array([DIRECT_MATCH_RADIUS])
         full, full_derivative = outside_profile(
             model_name, charge, omega, single_radius
-        )
-        schw, schw_derivative = outside_profile(
-            model_name, 0.0, omega, single_radius
         )
         for reference_radius in (100.0, 120.0, 140.0):
             source, source_derivative, response, response_derivative = basis_pair_profile(
@@ -768,31 +757,12 @@ def run():
                 ),
                 np.array([full[0], full_derivative[0]], dtype=complex),
             )
-            schw_source, schw_source_derivative, schw_response, schw_response_derivative = basis_pair_profile(
-                model_name, 0.0, omega, single_radius, reference_radius
-            )
-            schw_coefficients = np.linalg.solve(
-                np.array(
-                    [
-                        [schw_source[0], schw_response[0]],
-                        [schw_source_derivative[0], schw_response_derivative[0]],
-                    ],
-                    dtype=complex,
-                ),
-                np.array([schw[0], schw_derivative[0]], dtype=complex),
-            )
-            reference_radius_values.append(
-                coefficients[1] / coefficients[0]
-                - schw_coefficients[1] / schw_coefficients[0]
-            )
+            reference_radius_values.append(coefficients[1] / coefficients[0])
 
-        
         master_radii = SHELL_RADII
         master_bundle = solution_bundle(model_name, charge, omega, master_radii)
-        master_schw_bundle = solution_bundle(model_name, 0.0, omega, master_radii)
         master_profile = (3.0 / (4.0 * np.pi)) * (
             renormalized_profile_from_bundle(model_name, charge, master_bundle)
-            - renormalized_profile_from_bundle(model_name, 0.0, master_schw_bundle)
         )
         window_results = {}
         for label, lower in (("12-80M", 12.0), ("16-80M", 16.0), ("20-80M", 20.0)):
@@ -872,8 +842,8 @@ def run():
                 label=rf"$M\omega={omega:g}$",
             )
         axes[row_index, 0].set_title(model_name.replace("_", "-").title())
-        axes[row_index, 0].set_ylabel(r"renormalized scalar response $\Delta\Lambda_0$")
-        axes[row_index, 1].set_ylabel("shell minus direct")
+        axes[row_index, 0].set_ylabel(r"$\mathrm{Re}\,\Lambda_0$")
+        axes[row_index, 1].set_ylabel(r"$\mathrm{Re}(\Lambda_0^{\mathrm{shell}}-\Lambda_0^{\mathrm{direct}})$")
         for axis in axes[row_index]:
             axis.axhline(0.0, lw=0.7)
             axis.set_xlabel(r"$\ell/\ell_{\rm ext}$")
