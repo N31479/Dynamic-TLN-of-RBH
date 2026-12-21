@@ -1,0 +1,250 @@
+[
+  {
+    "file": "response",
+    "column": "kappa",
+    "max_absolute_difference": 6.483000802859351e-09,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "response",
+    "column": "excess_matched",
+    "max_absolute_difference": 7.49242445863274e-09,
+    "atol": 0.008,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "polar_orders",
+    "column": "kappa",
+    "max_absolute_difference": 0.0,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "axial_orders",
+    "column": "kappa",
+    "max_absolute_difference": 7.045832361995963e-09,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "response",
+    "column": "kappa",
+    "max_absolute_difference": 6.483000802859351e-09,
+    "atol": 1e-06,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "coefficients",
+    "column": "kappa_0.002",
+    "max_absolute_difference": 5.5240378937782e-09,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "coefficients",
+    "column": "kappa_0.004",
+    "max_absolute_difference": 6.483000802859351e-09,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "coefficients",
+    "column": "kappa0",
+    "max_absolute_difference": 8.8828142619235e-09,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "hayward_reconstruction",
+    "column": "S_real",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-08,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "hayward_reconstruction",
+    "column": "D_real",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-06,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "hayward_reconstruction",
+    "column": "delta_can_real",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-08,
+    "rtol": 0.0001,
+    "passed": true
+  },
+  {
+    "file": "hayward_reconstruction",
+    "column": "delta_full_real",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-08,
+    "rtol": 0.0001,
+    "passed": true
+  },
+  {
+    "file": "competing_axial_peaks",
+    "column": "peak",
+    "max_absolute_difference": 2.7131741298092038e-11,
+    "atol": 1e-06,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "competing_axial_peaks",
+    "column": "height",
+    "max_absolute_difference": 1.0758061108617767e-11,
+    "atol": 1e-05,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "Table_07_qnm_proximity",
+    "column": "damping_width_offset",
+    "max_absolute_difference": 2.1974292385706917e-09,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "Table_07_qnm_proximity",
+    "column": "td_min",
+    "max_absolute_difference": 2.837401424926611e-10,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "Table_07_qnm_proximity",
+    "column": "td_max",
+    "max_absolute_difference": 1.1234508878743554e-09,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "impedance_grid",
+    "column": "kappa0",
+    "max_absolute_difference": 8.8828142619235e-09,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "impedance_grid",
+    "column": "nu0",
+    "max_absolute_difference": 1.6342482922482304e-13,
+    "atol": 1e-09,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "impedance_grid",
+    "column": "current_nu",
+    "max_absolute_difference": 1.461053500406706e-13,
+    "atol": 1e-09,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "poles",
+    "column": "wr",
+    "max_absolute_difference": 1.8331092199730392e-10,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "poles",
+    "column": "damping",
+    "max_absolute_difference": 1.704199004137763e-10,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "poles",
+    "column": "grav",
+    "max_absolute_difference": 8.505153248350439e-10,
+    "atol": 1e-06,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "mode_summary",
+    "column": "wr",
+    "max_absolute_difference": 1.8331092199730392e-10,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "mode_summary",
+    "column": "damping",
+    "max_absolute_difference": 1.704199004137763e-10,
+    "atol": 1e-07,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "mode_summary",
+    "column": "td_wr",
+    "max_absolute_difference": 7.947142943720564e-12,
+    "atol": 1e-06,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "mode_summary",
+    "column": "td_damping",
+    "max_absolute_difference": 3.771608025893158e-12,
+    "atol": 1e-06,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "polar_convergence",
+    "column": "intercept_error",
+    "max_absolute_difference": 2.9367333116425698e-06,
+    "atol": 0.003,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "polar_orders",
+    "column": "independent_low_frequency_limit",
+    "max_absolute_difference": 1.895966121523429e-05,
+    "atol": 0.0001,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "axial_orders",
+    "column": "independent_low_frequency_limit",
+    "max_absolute_difference": 4.5331652101410214e-05,
+    "atol": 0.0001,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "axial_convergence",
+    "column": "intercept_error",
+    "max_absolute_difference": 1.949970143577673e-06,
+    "atol": 0.0001,
+    "rtol": 0,
+    "passed": true
+  }
+]

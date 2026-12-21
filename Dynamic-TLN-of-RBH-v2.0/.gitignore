@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+__MACOSX/
+*.so
+*.dylib
+coupled/cache/
+coupled/fast/
+coupled/higher/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk

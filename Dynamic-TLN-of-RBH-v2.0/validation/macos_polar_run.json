@@ -1,0 +1,138 @@
+[
+  {
+    "file": "response",
+    "column": "kappa",
+    "max_absolute_difference": 6.305328703604118e-09,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "response",
+    "column": "excess_matched",
+    "max_absolute_difference": 6.402110841463582e-09,
+    "atol": 0.008,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "polar_orders",
+    "column": "kappa",
+    "max_absolute_difference": 6.305328703604118e-09,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "coefficients",
+    "column": "kappa_0.002",
+    "max_absolute_difference": 6.305328703604118e-09,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "coefficients",
+    "column": "kappa_0.004",
+    "max_absolute_difference": 5.158282689876614e-09,
+    "atol": 0.005,
+    "rtol": 0.0005,
+    "passed": true
+  },
+  {
+    "file": "coefficients",
+    "column": "kappa0",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-09,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "hayward_reconstruction",
+    "column": "S_real",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-08,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "hayward_reconstruction",
+    "column": "D_real",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-06,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "hayward_reconstruction",
+    "column": "delta_can_real",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-08,
+    "rtol": 0.0001,
+    "passed": true
+  },
+  {
+    "file": "hayward_reconstruction",
+    "column": "delta_full_real",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-08,
+    "rtol": 0.0001,
+    "passed": true
+  },
+  {
+    "file": "competing_axial_peaks",
+    "column": "peak",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-06,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "competing_axial_peaks",
+    "column": "height",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-05,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "Table_07_qnm_proximity",
+    "column": "damping_width_offset",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-10,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "Table_07_qnm_proximity",
+    "column": "td_min",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-10,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "Table_07_qnm_proximity",
+    "column": "td_max",
+    "max_absolute_difference": 0.0,
+    "atol": 1e-10,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "polar_convergence",
+    "column": "intercept_error",
+    "max_absolute_difference": 2.940818891516983e-06,
+    "atol": 0.003,
+    "rtol": 0,
+    "passed": true
+  },
+  {
+    "file": "polar_orders",
+    "column": "independent_low_frequency_limit",
+    "max_absolute_difference": 1.895465263856977e-05,
+    "atol": 0.0001,
+    "rtol": 0,
+    "passed": true
+  }
+]
